@@ -1,0 +1,14 @@
+Bias Mitigation Token Limit Handling: setup (5 minutes)
+
+1. Install Python 3.9 or newer, and VS Code.
+2. Open this folder in VS Code, then open a terminal (Terminal > New Terminal) and run:
+       pip install openai
+3. Get a free Groq API key: go to https://console.groq.com/keys, sign in, click "Create API Key" and copy it.
+4. Open config.py and paste the key between the quotes. Save.
+5. Run:
+       python main.py
+   and answer the questions. sample_inputs.md has ready-made answers you can paste.
+
+If a model is busy or stops working: open models.md and change the list in groq.py (or add GROQ_MODELS in config.py).
+Free plan limits (per account): 30 requests a minute, 1,000 a day. If you see "Rate limit", wait a minute and try again.
+config.py is in .gitignore so your key is never uploaded to GitHub.
